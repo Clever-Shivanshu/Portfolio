@@ -41,7 +41,7 @@ export default function About() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-black uppercase mb-1">The Spark (2021)</h3>
-                                <p className="text-gray-600 font-bold text-sm">Started with Python & HTML. Built my first static websites and fell in love with the instant feedback loop of web dev.</p>
+                                <p className="text-gray-600 font-bold text-sm">Started with Python & HTML. Built my first static websites and fell in love with it.</p>
                             </div>
                         </div>
 
@@ -52,7 +52,7 @@ export default function About() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-black uppercase mb-1">The Grind (Present)</h3>
-                                <p className="text-gray-800 font-bold text-sm">Mastering the MERN stack and Next.js. Building SaaS products, freelancing, and contributing to open source.</p>
+                                <p className="text-gray-800 font-bold text-sm">Mastering the MERN stack, MongoDB and Next.js. Building SaaS products, and freelancing.</p>
                             </div>
                         </div>
 
