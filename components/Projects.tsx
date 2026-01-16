@@ -43,7 +43,7 @@ export default function Projects() {
                         <div className="inline-flex items-center gap-2 bg-[#6d28d9] text-white px-4 py-1 rounded-full border-2 border-black shadow-[4px_4px_0px_#000] mb-6">
                             <span className="font-black uppercase tracking-wide text-sm">Portfolio</span>
                         </div>
-                        <h2 className="text-6xl md:text-7xl font-black text-black uppercase tracking-tighter leading-none">
+                        <h2 className="text-3xl md:text-7xl font-black text-black uppercase tracking-tighter leading-none">
                             FEATURED <br />
                             <span className="text-transparent text-stroke-2">DEPLOYMENTS</span>
                         </h2>
