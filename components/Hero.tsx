@@ -59,7 +59,7 @@ export default function Hero() {
                         <div className="relative z-10 bg-black p-4 rounded-3xl border-2 border-black shadow-[8px_8px_0px_#6d28d9] rotate-3 hover:rotate-0 transition-all duration-500">
                             <div className="aspect-[4/5] bg-[#6d28d9] rounded-2xl border-2 border-white/20 overflow-hidden relative group">
                                 <img
-                                    src="https://shivanshu.vercel.app/pic.jpg"
+                                    src="/shivanshu.jpg"
                                     alt="Shivanshu"
                                     className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
                                 />
