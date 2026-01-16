@@ -20,10 +20,10 @@ export default function Hero() {
                     >
                         <div className="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-lg font-bold text-sm mb-8 shadow-[4px_4px_0px_#6d28d9]">
                             <Zap size={16} className="text-[#facc15] fill-[#facc15]" />
-                            <span>v3.0 // ONLINE</span>
+                            <span>// FULL STACK DEV</span>
                         </div>
 
-                        <h1 className="text-6xl md:text-8xl font-black text-black leading-[0.9] mb-8 tracking-tighter">
+                         <h1 className="text-4xl md:text-8xl font-black text-black leading-[0.9] mb-8 tracking-tighter">
                             ARCHITECTING <br />
                             <span className="text-[#6d28d9]">DIGITAL</span> <br />
                             REALITIES.
