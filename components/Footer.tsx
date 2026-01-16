@@ -40,17 +40,17 @@ export default function Footer() {
                                 <h3 className="font-black text-gray-500 uppercase tracking-widest text-sm mb-6">Socials</h3>
                                 <ul className="space-y-4">
                                     <li>
-                                        <a href="https://github.com/shivanshu" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
+                                        <a href="https://github.com/Clever-Shivanshu" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
                                             <Github size={20} /> Github
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://twitter.com/shivanshu" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
+                                        <a href="https://x.com/ShivanshuCodes" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
                                             <Twitter size={20} /> Twitter
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://linkedin.com" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
+                                        <a href="https://www.linkedin.com/in/shivanshucodes" target="_blank" className="font-bold text-xl hover:text-[#6d28d9] transition-colors flex items-center gap-2 lg:justify-end">
                                             <Linkedin size={20} /> LinkedIn
                                         </a>
                                     </li>
