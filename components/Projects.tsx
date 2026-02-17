@@ -3,19 +3,19 @@ import { ExternalLink, Github, Lock, Layout, Globe, ArrowUpRight } from 'lucide-
 const projects = [
     {
     title: "Create Buzz Agency",
-    subtitle: "Modern Marketing Agency Platform",
-    desc: "A high-performance marketing agency website built with a strong focus on brand authority, seamless animations, and conversion-driven UI. Designed to showcase services, case studies, and client trust while maintaining lightning-fast performance and SEO optimization.",
+    subtitle: "The All-in-One Creative Agency",
+    desc: "A high-performance agency website built with a strong focus on brand authority and SEO while maintaining lightning-fast performance.",
     tech: ["Next.js (App Router)", "Tailwind CSS", "TypeScript", "Framer Motion"],
     color: "bg-[#0f172a]",
-    link: "https://createbuzz-agency.vercel.app/",
-    image: "/createbuzz.png",
+    link: "https://createbuzz.in/",
+    image: "/cb.png",
     status: "Live Project"
 },
     {
         title: "Traceless Chat",
         subtitle: "E2E Encrypted Messaging",
         desc: "A privacy-first chat application featuring military-grade encryption and disappearing messages. Built for absolute anonymity.",
-        tech: ["React", "Node.js", "WebRTC", "Web Crypto API"],
+        tech: ["Next.js (Pages Router)","ShadCn","WebRTC", "Web Crypto API"],
         color: "bg-[#facc15]",
         link: "http://tracelesschat.online/",
         image: "/tc.png",
