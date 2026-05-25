@@ -11,6 +11,16 @@ const projects = [
     image: "/nitish.png",
     status: "Real Client Project"
 },
+    {
+    title: "KC Sir Business",
+    subtitle: "Business Studies Learning Platform",
+    desc: "A feature-rich educational platform built for a business studies educator, focused on student engagement, structured learning delivery, and scalable course presentation.",
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
+    color: "bg-[#f59e0b]",
+    link: "https://www.kcsirbusiness.in/",
+    image: "/kcsir.png",
+    status: "Real Client Project"
+},
 {
     title: "Rajni",
     subtitle: "Financial Advisor & Wealth Management Platform",
@@ -61,16 +71,6 @@ const projects = [
         image: "/growth.png",
         status: "Frontend UI Project"
     },
-     {
-        title: "Red Payment",
-        subtitle: "Digital Payment Company Landing Page",
-        desc: "A sleek fintech dashboard interface showcasing advanced frontend architecture, reusable components, and premium UI interactions.",
-        tech: ["Next.js", "Tailwind CSS", "Shadcn", "Responsive Design","TypeScript"],
-        color: "bg-[#dc2626]",
-        link: "#",
-        image: "/red.png",
-        status: "Frontend UI Project"
-    },
 ];
 
 export default function Projects() {
@@ -113,7 +113,7 @@ export default function Projects() {
                                         </span>
                                     </div>
                                     {p.image ? (
-                                        <img src={p.image} alt={p.title} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" onError={(e) => e.currentTarget.style.display = 'none'} />
+                                        <img src={p.image} alt={p.title} className="w-full h-full object-cover grayscale-0 group-hover:grayscale-100 transition-all duration-500" onError={(e) => e.currentTarget.style.display = 'none'} />
                                     ) : (
                                         <div className="w-full h-full flex items-center justify-center">
                                             <Layout size={48} className="text-gray-300" />
