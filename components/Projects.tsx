@@ -2,6 +2,26 @@ import { ExternalLink, Github, Lock, Layout, Globe, ArrowUpRight } from 'lucide-
 
 const projects = [
     {
+    title: "Nitish Sir",
+    subtitle: "EdTech Platform for IIT-JEE Physics",
+    desc: "A high-converting educational platform built for a real physics educator, focused on student onboarding, trust-building, and conversion-driven design.",
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
+    color: "bg-[#facc15]",
+    link: "https://www.nitishsir.in/",
+    image: "/nitish.png",
+    status: "Real Client Project"
+},
+{
+    title: "Rajni",
+    subtitle: "Financial Advisor & Wealth Management Platform",
+    desc: "A modern finance-focused client website designed to establish authority, improve lead generation, and simplify investment consultation workflows.",
+    tech: ["Next.js", "Tailwind CSS", "TypeScript", "Modern UI/UX"],
+    color: "bg-[#14532d]",
+    link: "https://www.rajniravi.in/",
+    image: "/rajni.png",
+    status: "Real Client Project"
+},
+    {
     title: "Create Buzz Agency",
     subtitle: "The All-in-One Creative Agency",
     desc: "A high-performance agency website built with a strong focus on brand authority and SEO while maintaining lightning-fast performance.",
@@ -11,26 +31,46 @@ const projects = [
     image: "/cb.png",
     status: "Live Project"
 },
-    {
-        title: "Traceless Chat",
-        subtitle: "E2E Encrypted Messaging",
-        desc: "A privacy-first chat application featuring military-grade encryption and disappearing messages. Built for absolute anonymity.",
-        tech: ["Next.js (Pages Router)","ShadCn","WebRTC", "Web Crypto API"],
-        color: "bg-[#facc15]",
-        link: "http://tracelesschat.online/",
-        image: "/tc.png",
-        status: "Live System"
-    },
+    // {
+    //     title: "Traceless Chat",
+    //     subtitle: "E2E Encrypted Messaging",
+    //     desc: "A privacy-first chat application featuring military-grade encryption and disappearing messages. Built for absolute anonymity.",
+    //     tech: ["Next.js (Pages Router)","ShadCn","WebRTC", "Web Crypto API"],
+    //     color: "bg-[#facc15]",
+    //     link: "http://tracelesschat.online/",
+    //     image: "/tc.png",
+    //     status: "Live System"
+    // },
     {
         title: "Adhyanam",
         subtitle: "An EdTech Platform",
         desc: "A comprehensive Learning Management System designed to bridge the gap between students and quality education.",
         tech: ["Vite", "MongoDB", "Fastify", "Node.js"],
         color: "bg-[#ef4444]",
-        link: "https://adhyanam.in",
+        link: "https://adhyanam.vercel.app/",
         image: "/adh.png",
         status: "Out Of Service"
-    }
+    },
+        {
+        title: "Growth.co",
+        subtitle: "Modern Business Growth Platform",
+        desc: "A modern frontend-focused business platform UI built with attention to responsiveness, animations, and clean user experience design.",
+        tech: ["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"],
+        color: "bg-[#22c55e]",
+        link: "",
+        image: "/growth.png",
+        status: "Frontend UI Project"
+    },
+     {
+        title: "Red Payment",
+        subtitle: "Digital Payment Company Landing Page",
+        desc: "A sleek fintech dashboard interface showcasing advanced frontend architecture, reusable components, and premium UI interactions.",
+        tech: ["Next.js", "Tailwind CSS", "Shadcn", "Responsive Design","TypeScript"],
+        color: "bg-[#dc2626]",
+        link: "#",
+        image: "/red.png",
+        status: "Frontend UI Project"
+    },
 ];
 
 export default function Projects() {
