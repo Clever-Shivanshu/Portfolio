@@ -67,7 +67,7 @@ const projects = [
         desc: "A modern frontend-focused business platform UI built with attention to responsiveness, animations, and clean user experience design.",
         tech: ["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"],
         color: "bg-[#22c55e]",
-        link: "",
+        link: "https://growth-co.vercel.app/",
         image: "/growth.png",
         status: "Frontend UI Project"
     },
