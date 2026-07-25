@@ -1,46 +1,70 @@
 import { ExternalLink, Github, Lock, Layout, Globe, ArrowUpRight } from 'lucide-react';
 
 const projects = [
+    
+ [
     {
-    title: "Nitish Sir",
-    subtitle: "EdTech Platform for IIT-JEE Physics",
-    desc: "A high-converting educational platform built for a real physics educator, focused on student onboarding, trust-building, and conversion-driven design.",
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
-    color: "bg-[#facc15]",
-    link: "https://www.nitishsir.in/",
-    image: "/nitish.png",
-    status: "Real Client Project"
-},
+        title: "Diksam",
+        subtitle: "B2B E-commerce & Corporate Gifting Platform",
+        desc: "A full-stack, enterprise-grade e-commerce platform built for bulk orders. Features a custom real-time support chat pipeline, passwordless OTP authentication, and a comprehensive admin management portal.",
+        tech: ["Next.js", "Fastify", "MongoDB", "Socket.io", "SCSS"],
+        color: "bg-[#aa393b]",
+        link: "https://www.diksam.com/",
+        image: "/diksam.png",
+        status: "Enterprise Client"
+    },
     {
-    title: "KC Sir Business",
-    subtitle: "Business Studies Learning Platform",
-    desc: "A feature-rich educational platform built for a business studies educator, focused on student engagement, structured learning delivery, and scalable course presentation.",
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
-    color: "bg-[#f59e0b]",
-    link: "https://www.kcsirbusiness.in/",
-    image: "/kcsir.png",
-    status: "Real Client Project"
-},
-{
-    title: "Rajni",
-    subtitle: "Financial Advisor & Wealth Management Platform",
-    desc: "A modern finance-focused client website designed to establish authority, improve lead generation, and simplify investment consultation workflows.",
-    tech: ["Next.js", "Tailwind CSS", "TypeScript", "Modern UI/UX"],
-    color: "bg-[#14532d]",
-    link: "https://www.rajniravi.in/",
-    image: "/rajni.png",
-    status: "Real Client Project"
-},
+        title: "Kavyaras",
+        subtitle: "Digital Poetry & Literature Platform",
+        desc: "A beautifully crafted digital space dedicated to poetry and literature. Designed with a focus on pristine typography, immersive reading experiences, and a distraction-free layout to let the written word shine.",
+        tech: ["Next.js", "Tailwind CSS", "React", "Responsive Design"],
+        color: "bg-[#0f172a]",
+        link: "https://www.kavyaras.in/",
+        image: "/kavyaras.png",
+        status: "Passion Project"
+    },
     {
-    title: "Create Buzz Agency",
-    subtitle: "The All-in-One Creative Agency",
-    desc: "A high-performance agency website built with a strong focus on brand authority and SEO while maintaining lightning-fast performance.",
-    tech: ["Next.js (App Router)", "Tailwind CSS", "TypeScript", "Framer Motion"],
-    color: "bg-[#0f172a]",
-    link: "https://createbuzz.in/",
-    image: "/cb.png",
-    status: "Live Project"
-},
+        title: "Nitish Sir",
+        subtitle: "EdTech Platform for IIT-JEE Physics",
+        desc: "A high-converting educational platform built for a real physics educator, focused on student onboarding, trust-building, and conversion-driven design.",
+        tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
+        color: "bg-[#facc15]",
+        link: "https://www.nitishsir.in/",
+        image: "/nitish.png",
+        status: "EdTech Client"
+    },
+    {
+        title: "KC Sir Business",
+        subtitle: "Business Studies Learning Platform",
+        desc: "A feature-rich educational platform built for a business studies educator, focused on student engagement, structured learning delivery, and scalable course presentation.",
+        tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
+        color: "bg-[#f59e0b]",
+        link: "https://www.kcsirbusiness.in/",
+        image: "/kcsir.png",
+        status: "EdTech Client"
+    },
+    {
+        title: "Rajni",
+        subtitle: "Financial Advisor & Wealth Management Platform",
+        desc: "A modern finance-focused client website designed to establish authority, improve lead generation, and simplify investment consultation workflows.",
+        tech: ["Next.js", "Tailwind CSS", "TypeScript", "Modern UI/UX"],
+        color: "bg-[#14532d]",
+        link: "https://www.rajniravi.in/",
+        image: "/rajni.png",
+        status: "FinTech Client"
+    },
+    {
+        title: "Create Buzz Agency",
+        subtitle: "The All-in-One Creative Agency",
+        desc: "A high-performance agency website built with a strong focus on brand authority and SEO while maintaining lightning-fast performance.",
+        tech: ["Next.js (App Router)", "Tailwind CSS", "TypeScript", "Framer Motion"],
+        color: "bg-[#0f172a]",
+        link: "https://createbuzz.in/",
+        image: "/cb.png",
+        status: "Agency Production"
+    }
+]
+
     // {
     //     title: "Traceless Chat",
     //     subtitle: "E2E Encrypted Messaging",
