@@ -2,7 +2,7 @@ import { ExternalLink, Github, Lock, Layout, Globe, ArrowUpRight } from 'lucide-
 
 const projects = [
     
- [
+
     {
         title: "Diksam",
         subtitle: "B2B E-commerce & Corporate Gifting Platform",
@@ -62,8 +62,8 @@ const projects = [
         link: "https://createbuzz.in/",
         image: "/cb.png",
         status: "Agency Production"
-    }
-]
+    },
+
 
     // {
     //     title: "Traceless Chat",
