@@ -10,16 +10,7 @@ Source code for my personal developer portfolio hosted at **[shivanshu.vercel.ap
 - Fast static/SSR delivery via **Next.js** & **Vercel**
 - Direct contact & social links
 
----
 
-## 🛠️ Tech Stack
-
-- **Framework:** Next.js / React
-- **Language:** TypeScript / JavaScript
-- **Styling:** CSS / Tailwind CSS
-- **Deployment:** Vercel
-
----
 
 ## 🚀 Local Development
 
